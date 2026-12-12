@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ertori": {
+      "type": "http",
+      "url": "https://ertori.com/mcp"
+    }
+  }
+}
