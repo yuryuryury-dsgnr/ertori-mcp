@@ -22,7 +22,7 @@ Ertori is a hosted, remote MCP server. There is nothing to download, build or ru
    ```
 
 2. Start the client's sign-in for the server. A browser page on ertori.com asks the user to allow read-only access.
-3. If the user has no Ertori account, they create one at https://ertori.com and connect their sources there. The connector needs Ertori Pro.
+3. If the user has no Ertori account, they create one at https://ertori.com and connect their sources there. The connector is free.
 4. Check it works: call `list_sources`, then `get_overview` with `period: "week"`.
 
 Keys for App Store Connect, Google Play, Google Analytics and the other sources are entered on ertori.com, not in the chat.

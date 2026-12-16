@@ -121,7 +121,7 @@ A project-level `.mcp.json` for Claude Code is in this repository too. Claude Co
 
 ## Pricing
 
-The dashboard is free for 2 projects with every source. The connector for Claude and other AI agents is part of Pro, $5/month, which also lifts the project limit. [Pricing](https://ertori.com/pricing)
+Free for 20 projects, with every source and this connector. Past that, $12 a year will add 50 projects; it isn't on sale yet, so for now there's no limit. [Pricing](https://ertori.com/pricing) and [what it costs to run](https://ertori.com/pricing/costs).
 
 ## Support
 
