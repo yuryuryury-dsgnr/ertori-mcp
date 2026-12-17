@@ -123,6 +123,13 @@ A project-level `.mcp.json` for Claude Code is in this repository too. Claude Co
 
 Free for 20 projects, with every source and this connector. Past that, $12 a year will add 50 projects; it isn't on sale yet, so for now there's no limit. [Pricing](https://ertori.com/pricing) and [what it costs to run](https://ertori.com/pricing/costs).
 
+## More
+
+- [What is Ertori?](https://ertori.com/about) Price, safety, and what it doesn't do, on one page. Your data is never used to train AI models.
+- [Dashboards for indie developers with several apps and sites, compared](https://ertori.com/guides/indie-app-dashboards-compared)
+- [App Store and Google Play in one dashboard](https://ertori.com/guides/app-store-and-google-play-in-one-dashboard)
+- [All your app and site revenue in one place](https://ertori.com/guides/all-app-revenue-in-one-place)
+
 ## Support
 
 hello@ertori.com
